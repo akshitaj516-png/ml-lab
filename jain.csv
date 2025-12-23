@@ -1,0 +1,5 @@
+exp,income,credit score,employment,colletral,loan approval
+1,high,good,yes,yes
+2,medium,good,yes,yes
+3,medium,bad,no,no
+4,high,bad,no,no
